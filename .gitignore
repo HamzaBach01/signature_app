@@ -1,0 +1,4 @@
+uploads/
+signatures/
+*.pyc
+_pycache_/
